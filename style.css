@@ -1,0 +1,29 @@
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.card {
+  width: 650px;
+  margin: 20px auto;
+  background-color: #d1c4e9;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 8px solid #7e57c26b;
+  cursor: pointer;
+}
+
+.card:hover {
+  background-color: #d1c4e8de;
+  border-bottom: none;
+}
+
+.card img {
+  width: 250px;
+  border-radius: 10px;
+}
+
+.info {
+  text-align: center;
+}
